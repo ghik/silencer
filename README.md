@@ -1,7 +1,7 @@
 # Silencer: Scala compiler plugin for warning suppression
 
 [![Build Status](https://travis-ci.org/ghik/silencer.svg?branch=master)](https://travis-ci.org/ghik/silencer)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.ghik/silencer-plugin_2.13.2/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.ghik/silencer-plugin_2.13.2)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.ghik/silencer-plugin_2.13.2)](https://central.sonatype.com/artifact/com.github.ghik/silencer-plugin_2.13.2)
 
 ## Compatibility
 
